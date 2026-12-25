@@ -1,0 +1,9 @@
+node_modules
+dist
+*.local
+.env
+logs
+.DS_Store
+server/builds
+server/built-assets
+server/data
